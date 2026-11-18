@@ -78,6 +78,8 @@ target/
 
 # Jupyter Notebook
 .ipynb_checkpoints
+1d.ipynb
+2d.ipynb
 
 # IPython
 profile_default/
